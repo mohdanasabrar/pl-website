@@ -1,0 +1,20 @@
+[build]
+  command = ""
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production]
+  environment = { CONTEXT = "production" }
+
+[context.deploy-preview]
+  environment = { CONTEXT = "deploy-preview" }
+
+[context.branch-deploy]
+  environment = { CONTEXT = "branch-deploy" }
